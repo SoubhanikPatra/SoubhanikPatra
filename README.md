@@ -18,7 +18,7 @@ I'm a **B.Tech CSE student** at Heritage Institute of Technology, Kolkata (CGPA:
 
 - 🔭 Currently exploring **Generative AI & LLMs**
 - 🌱 Deepening my skills in **Deep Learning & Autonomous Agents**
-- 🏆 Participant in **Google Solution Challenge 2025** & **MLH Hackathons**
+- 🏆 Participant in **Status Code 2, IIIT Kalyani, MLH Hackathon**
 - 💬 Ask me about **Python, ML pipelines, EDA, and Generative AI**
 - 📍 Based in **Kolkata, West Bengal, India**
 
