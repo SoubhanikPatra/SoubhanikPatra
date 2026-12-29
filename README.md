@@ -30,7 +30,6 @@ Final-year **B.Tech CSE (AI/ML)** student building production-grade **backend sy
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 **Backend & Databases**
 
@@ -58,7 +57,7 @@ Final-year **B.Tech CSE (AI/ML)** student building production-grade **backend sy
 
 ## 🚀 Featured Projects
 
-### 🛡️ [TokenGate](#) — *Multi-Tenant LLM API Proxy Gateway*
+### 🛡️ [TokenGate](https://github.com/SoubhanikPatra/TokenGate) — *Multi-Tenant LLM API Proxy Gateway*
 A three-tier B2B LLM gateway for managing shared, rate-limited upstream API keys. Features noisy-neighbor protection via sliding-window rate limiting, per-tenant SHA-256 prompt caching, resilient `429`/`5xx`/timeout retry handling, and per-tenant observability logging.
 
 `FastAPI` `SQLite (WAL)` `Docker` `Gemini API` `React` `Nginx`
